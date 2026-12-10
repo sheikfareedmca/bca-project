@@ -1,0 +1,17 @@
+{
+  "name": "indian-car-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Indian Car Booking Management System — MERN Stack (User / Admin / Super Admin)",
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently -n API,WEB -c yellow,cyan \"npm:server\" \"npm:client\"",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
